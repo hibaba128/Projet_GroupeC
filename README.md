@@ -1,6 +1,6 @@
 # Dépôt du Groupe C
 
-Bienvenue ! Ce dépôt est réservé au projet du Groupe A.
+Bienvenue ! Ce dépôt est réservé au projet du Groupe C.
 
 ## Consignes pour le dépôt :
 
